@@ -297,7 +297,7 @@ export default function Waitlist() {
               <div className="grid grid-cols-3 gap-2 sm:gap-4 pt-2">
                 {[
                   { num: 'All', label: 'Campuses eligible' },
-                  { num: '₦1,500', label: 'Per 30-min cycle' },
+                  { num: '30m', label: 'Fast wash cycle' },
                   { num: '0', label: 'Queues. Ever.' },
                 ].map(s => (
                   <div

@@ -5,7 +5,12 @@ export default function Footer() {
   const [modalOpen, setModalOpen] = useState(false)
   const [activeDoc, setActiveDoc] = useState<LegalDocType>('refund')
 
-  const links = ['How It Works', 'Pricing', 'FAQ', 'Contact']
+  const links = [
+    { label: 'How It Works', href: '#how' },
+    { label: 'Wash Modes',   href: '#modes' },
+    { label: 'FAQ',          href: '#faq' },
+    { label: 'Contact',      href: '#contact' },
+  ]
   const legalDocs: { name: string; type: LegalDocType }[] = [
     { name: 'Privacy Policy', type: 'privacy' },
     { name: 'Terms of Use',   type: 'terms' },
@@ -107,12 +112,12 @@ export default function Footer() {
             <div style={{ fontSize: '10px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#8aa8ab', marginBottom: '4px' }}>Platform</div>
             {links.map(l => (
               <a
-                key={l}
-                href={`#${l.toLowerCase().replace(/ /g, '')}`}
+                key={l.href}
+                href={l.href}
                 className="transition-all hover:text-[#0b3c42]"
                 style={{ fontSize: '13px', fontWeight: 500, color: '#5a7578', textDecoration: 'none' }}
               >
-                {l}
+                {l.label}
               </a>
             ))}
           </div>

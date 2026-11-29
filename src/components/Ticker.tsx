@@ -1,7 +1,7 @@
 const items = [
   'Solar-Powered Machines', 'Book From Your Phone', '4-Digit PIN Unlock',
   '30-Min Guaranteed Slot', '10-Min Buffer Protocol', 'Zero Queue System',
-  'Instant Payment Verify', 'No Light Issues', '₦1,500 Per Cycle',
+  'Instant Payment Verify', 'No Light Issues', 'Pay-Per-Load Flat Rate',
 ]
 
 export default function Ticker() {

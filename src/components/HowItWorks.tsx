@@ -6,7 +6,7 @@ gsap.registerPlugin(ScrollTrigger)
 
 const steps = [
   { num: '01', icon: 'apartment',             title: 'Select Bay & Campus',  body: 'Open the live hostel map. Pick your campus, check machine specs and active load cycles. Past slots are hidden — only future time is bookable.',                                         accent: '#0b3c42' },
-  { num: '02', icon: 'credit_card_clock',     title: 'Pick Slot & Pay',      body: 'Choose your guaranteed 30-minute window. Pay ₦1,500 via Card, Transfer, or USSD. Payment confirmed by webhook in seconds — slot locked instantly.',                                      accent: '#fd8451' },
+  { num: '02', icon: 'credit_card_clock',     title: 'Pick Slot & Pay',      body: 'Choose your guaranteed 30-minute window. Pay per load via Card, Transfer, or USSD. Payment confirmed by webhook in seconds — slot locked instantly.',                                      accent: '#fd8451' },
   { num: '03', icon: 'pin',                   title: 'Get Your PIN',         body: 'A unique 4-digit unlock PIN is sent to your email and visible in the app. Valid only during your booked time window — single use, non-transferable.',                                      accent: '#0b3c42' },
   { num: '04', icon: 'local_laundry_service', title: 'Unlock & Wash',        body: 'Arrive at the machine, type your PIN on the keypad. The relay closes, power activates. Machine runs on solar — no NEPA dependency, no interruptions.',                                   accent: '#fd8451' },
 ]

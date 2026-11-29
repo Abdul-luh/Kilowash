@@ -128,7 +128,7 @@ export default function LegalModal({ isOpen, onClose, activeDoc, onSelectDoc }: 
               <section>
                 <h4 className="font-bold text-[#0b3c42] text-[14px] mb-1.5">1. No-Refund Principle</h4>
                 <p>
-                  When you lock a 30-minute washing slot for ₦1,500, that specific machine’s power relay is dedicated exclusively to you. That time window is immediately blocked out across the campus registry, preventing any other student from reserving or using it.
+                  When you lock a 30-minute washing slot, that specific machine’s power relay is dedicated exclusively to you. That time window is immediately blocked out across the campus registry, preventing any other student from reserving or using it.
                 </p>
               </section>
 

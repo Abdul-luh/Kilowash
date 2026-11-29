@@ -5,7 +5,7 @@ export default function Navbar() {
 
   const links = [
     { label: 'How It Works', href: '#how' },
-    { label: 'Pricing',      href: '#pricing' },
+    { label: 'Wash Modes',   href: '#modes' },
     { label: 'FAQ',          href: '#faq' },
     { label: 'Contact',      href: '#contact' },
   ]

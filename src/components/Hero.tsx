@@ -150,7 +150,7 @@ export default function Hero() {
               {[
                 { label: 'Active Bays',    value: '18 / 20 Online',       accent: '#0b3c42' },
                 { label: 'Buffer SLA',     value: '10m Guaranteed',        accent: '#0b3c42' },
-                { label: 'Per Cycle',      value: '₦1,500 Flat',           accent: '#fd8451' },
+                { label: 'Billing',        value: 'Pay Per Load',          accent: '#fd8451' },
               ].map((m, i) => (
                 <div key={m.label} className="flex items-center gap-4">
                   {i > 0 && <div className="h-8 w-px hidden sm:block" style={{ background: '#b8c6c9' }}></div>}
