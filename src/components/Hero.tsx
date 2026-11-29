@@ -1,8 +1,8 @@
 import trousers from '../assets/trousers.png'
 import natives from '../assets/natives.png'
 import machine from '../assets/the machine.png'
-import HeroImg from '../assets/Hero.png'
-import fila from '../assets/fila.png'
+// import HeroImg from '../assets/Hero.png'
+import HeroImg from '../assets/Vision.png'
 import foldedTs from '../assets/folded Ts.png'
 
 const bays = [
@@ -184,7 +184,7 @@ export default function Hero() {
           {/* Right — raised card with inset image frame */}
           <div className="lg:col-span-5 relative flex items-center justify-center" style={{ animation: 'slideUp 0.9s cubic-bezier(.22,1,.36,1) 0.2s both' }}>
             <div
-              className="relative w-full max-w-[420px] rounded-3xl p-5"
+              className="relative w-full max-w-[490px] rounded-3xl p-4"
               style={{ background: '#dde8ea', boxShadow: '10px 10px 24px #b0bec0, -10px -10px 24px #ffffff' }}
             >
               {/* Inset image frame */}
@@ -194,22 +194,10 @@ export default function Hero() {
               >
                 <img
                   src={HeroImg}
-                  alt="3D claymorphic laundry scene"
+                  alt="Kilowash solar-powered campus laundry bay"
                   className="w-full h-auto object-cover"
-                  style={{ transform: 'scale(0.97)', borderRadius: '1rem' }}
+                  style={{ transform: 'scale(1.06)', borderRadius: '1rem' }}
                 />
-              </div>
-
-              {/* Raised badge: top right — fila logo with 2-second vibration */}
-              <div
-                className="absolute -top-4 -right-4 px-2 py-1 rounded-2xl flex items-center z-10"
-                style={{
-                  background: '#dde8ea',
-                  boxShadow: '4px 4px 10px #b8c6c9, -4px -4px 10px #ffffff',
-                  animation: 'vibrate 2.4s ease-in-out infinite 1.0s',
-                }}
-              >
-                <img src={fila} alt="Fila" className="h-16 w-auto object-contain" />
               </div>
 
               {/* Raised badge: bottom left */}
@@ -222,15 +210,6 @@ export default function Hero() {
                   <div style={{ fontSize: '9px', fontWeight: 700, letterSpacing: '0.1em', color: '#8aa8ab', textTransform: 'uppercase' }}>Protocol</div>
                   <div style={{ fontSize: '12px', fontWeight: 700, color: '#0b3c42' }}>10-Min Buffer Enforced</div>
                 </div>
-              </div>
-
-              {/* Inset pill: Solar */}
-              <div
-                className="absolute bottom-16 -right-5 px-3 py-1.5 rounded-full flex items-center gap-1.5"
-                style={{ background: '#0b3c42', boxShadow: '4px 4px 10px rgba(11,60,66,0.4), -2px -2px 6px rgba(255,255,255,0.3)' }}
-              >
-                <span className="material-symbols-outlined text-[14px]" style={{ color: '#fd8451' }}>wb_sunny</span>
-                <span style={{ fontSize: '10px', fontWeight: 700, letterSpacing: '0.08em', color: 'rgba(255,255,255,0.8)', textTransform: 'uppercase' }}>Solar Powered</span>
               </div>
             </div>
           </div>
