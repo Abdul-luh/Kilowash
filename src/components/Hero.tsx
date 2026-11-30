@@ -190,13 +190,26 @@ export default function Hero() {
               {/* Inset image frame */}
               <div
                 className="rounded-2xl overflow-hidden"
-                style={{ boxShadow: 'inset 5px 5px 12px #b8c6c9, inset -5px -5px 12px #ffffff' }}
+                style={{
+                  boxShadow: 'inset 5px 5px 12px #b8c6c9, inset -5px -5px 12px #ffffff',
+                  transform: 'translateZ(0)',
+                }}
               >
                 <img
                   src={HeroImg}
                   alt="Kilowash solar-powered campus laundry bay"
                   className="w-full h-auto object-cover"
-                  style={{ transform: 'scale(1.06)', borderRadius: '1rem' }}
+                  style={{
+                    transform: 'scale(1.06)',
+                    borderRadius: '1rem',
+                    transition: 'transform 0.5s cubic-bezier(0.22, 1, 0.36, 1)',
+                  }}
+                  onMouseEnter={e => {
+                    e.currentTarget.style.transform = 'scale(1.14)'
+                  }}
+                  onMouseLeave={e => {
+                    e.currentTarget.style.transform = 'scale(1.06)'
+                  }}
                 />
               </div>
 
