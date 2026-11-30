@@ -7,19 +7,29 @@ import FAQ from './components/FAQ'
 import Waitlist from './components/Waitlist'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import About from './pages/About'
+import { usePathname } from './lib/navigation'
 
 export default function App() {
+  const pathname = usePathname()
+
   return (
     <>
       <Navbar />
       <main>
-        <Hero />
-        <Ticker />
-        <HowItWorks />
-        <Pricing />
-        <FAQ />
-        <Waitlist />
-        <Contact />
+        {pathname === '/about' ? (
+          <About />
+        ) : (
+          <>
+            <Hero />
+            <Ticker />
+            <HowItWorks />
+            <Pricing />
+            <FAQ />
+            <Waitlist />
+            <Contact />
+          </>
+        )}
       </main>
       <Footer />
     </>

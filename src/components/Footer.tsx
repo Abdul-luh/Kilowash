@@ -1,11 +1,13 @@
 import { useState } from 'react'
 import LegalModal, { type LegalDocType } from './LegalModal'
+import { navigateTo } from '../lib/navigation'
 
 export default function Footer() {
   const [modalOpen, setModalOpen] = useState(false)
   const [activeDoc, setActiveDoc] = useState<LegalDocType>('refund')
 
   const links = [
+    { label: 'About',        href: '/about' },
     { label: 'How It Works', href: '#how' },
     { label: 'Wash Modes',   href: '#modes' },
     { label: 'FAQ',          href: '#faq' },
@@ -99,6 +101,7 @@ export default function Footer() {
             </p>
             <a
               href="#waitlist"
+              onClick={e => navigateTo('#waitlist', e)}
               className="inline-flex items-center gap-2 self-start px-4 py-2 rounded-full transition-all"
               style={{ background: '#fd8451', boxShadow: '4px 4px 10px rgba(253,132,81,0.4), -2px -2px 6px rgba(255,255,255,0.5)', textDecoration: 'none' }}
             >
@@ -114,6 +117,7 @@ export default function Footer() {
               <a
                 key={l.href}
                 href={l.href}
+                onClick={e => navigateTo(l.href, e)}
                 className="transition-all hover:text-[#0b3c42]"
                 style={{ fontSize: '13px', fontWeight: 500, color: '#5a7578', textDecoration: 'none' }}
               >
